@@ -1,0 +1,168 @@
+<html>
+<head>
+  <title>회원가입창(Join & Login)</title>
+</head>
+<body>
+  <table border="0px" width="1000px" align="center">
+    <tr>
+      <td>
+        <table border="0px" width="100%" height="100px">
+          <tr>
+            <td width="150px"><img src="../../images/45.jpg" width="150px" height="100px" /></td>
+            <td width="700px">
+              <h1 align="center">회원가입창(Join & Login)</h1>
+            </td>
+            <td width="150px" align="right" valign="top">
+              <p>
+                <a href="#">홈으로</a>
+                <a href="#">다운로드</a>
+                <a href="#">공지사항</a>
+              </p>
+            </td>
+          </tr>
+        </table>
+        <table border="0px" width="100%" height="700px" bgcolor="#fff">
+          <tr>
+            <td valign="top">
+              <table border="0px" width="500px" align="center">
+                <tr>
+                  <td bgcolor="#cff" valign="top">
+                    <h2 align="center">회 원 가 입</h2>
+                    <table border="0" cellpadding="10" cellspacing="0" align="center">
+                      <thead>
+                        <tr>
+                          <th colspan="2">- 필수입력항목 -</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th>아이디</th>
+                          <td><input type="text" name="userid" id="userid" required autofocus placeholder="아이디를 입력" /></td>
+                        </tr>
+                        <tr>
+                          <th>패스워드</th>
+                          <td><input type="password" name="pwd" id="pwd" placeholder="패스워드를 입력" /></td>
+                        </tr>
+                        <tr>
+                          <th>성명</th>
+                          <td><input type="text" name="name" id="name" placeholder="성명을 입력" /></td>
+                        </tr>
+                        <tr>
+                          <th>생년월일</th>
+                          <td><input type="date" name="today" id="today" /></td>
+                        </tr>
+                        <tr>
+                          <th>성별</th>
+                          <td>
+                            <input type="radio" name="gender" id="gender1" value="남자" checked>남자 &nbsp;&nbsp;
+                            <input type="radio" name="gender" id="gender2" value="여자">여자
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <br>
+                    <table border="0" cellpadding="10" cellspacing="0" align="center">
+                      <thead>
+                        <tr>
+                          <th colspan="2">- 선택입력항목 -</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th>취미</th>
+                          <td>
+                            <input type="checkbox" name="hobby" id="hobby1" value="등산" checked>등산
+                            <input type="checkbox" name="hobby" id="hobby2" value="낚시">낚시
+                            <input type="checkbox" name="hobby" id="hobby3" value="골프">골프
+                            <input type="checkbox" name="hobby" id="hobby4" value="요리">요리
+                            <input type="checkbox" name="hobby" id="hobby5" value="바둑">바둑
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>직업</th>
+                          <td>
+                            <select name="job" id="job">
+                              <option>회사원</option>
+                              <option>공무원</option>
+                              <option>요리사</option>
+                              <option>은행원</option>
+                              <option>군인</option>
+                              <option>학생</option>
+                              <option>기타</option>
+                            </select>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>소속</th>
+                          <td><input type="text" name="sosok" value="인사과" id="sosok" size="10" maxlength="10" /></td>
+                        </tr>
+                        <tr>
+                          <th>자기소개</th>
+                          <td><textarea name="content" id="content" rows="5" cols="40"></textarea></td>
+                        </tr>
+                        <tr>
+                          <td colspan="2"><input type="file" name="fName" id="fName" /></td>
+                        </tr>
+                        <tr>
+                          <td colspan="2" align="center">
+                            <input type="submit" value="회원가입">
+                            <input type="reset" value="취소">
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td valign="top">
+              <table border="0px" width="450px" align="center">
+                <tr>
+                  <td>
+                    <table border="0px" width="100%" height="300px">
+                      <tr>
+                        <td bgcolor="#cfc" valign="top">
+                          <h2 align="center">로그인</h2><br>
+                          <table align="center">
+                            <tr>
+                              <th>아이디</th>
+                              <td><input type="text" name="loginId" /></td>
+                            </tr>
+                            <tr>
+                              <th>패스워드</th>
+                              <td><input type="password" name="loginPwd" /></td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" align="center">
+                                <br>
+                                <input type="submit" value="로그인" />
+                                <input type="reset" value="취소" />
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <table border="0px" width="100%" height="350px">
+                      <tr>
+                        <td bgcolor="#1a6" align="center">
+                          <video src="../../images/cat.mp4" width="90%" height="300px" controls loop></video>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+        <table border="0px" width="100%" height="100px">
+          <tr>
+            <td bgcolor="#cf6" align="center">Copyright ⓒ 2026 Your Company All rights reserved.</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>test21.html</title>
+  <style>
+    body {
+      margin: 0px;
+      padding: 0px;
+    }
+    .item {
+      width: 100px;
+      height: 100px;
+      border: 1px solid gray;
+      margin: 10px;
+    }
+    .item1 {background-color: aquamarine;}
+    .item2 {background-color: pink;}
+    .item3 {background-color: blue;}
+    .item4 {background-color: blueviolet;}
+    .item5 {background-color: brown;}
+    .item6 {background-color: gray;}
+    .item7 {background-color: yellow;}
+    .item8 {background-color: orange;}
+    .item9 {background-color: green;}
+    .item10 {background-color:gold;}
+    
+    .container {
+      background-color: beige;
+      height: 100vh;
+      display: flex;
+      flex-direction: row;  /* row(기본), colum */
+      flex-flow: row wrap;  /* nowrap(기본, wrap) */
+      /* 수평정렬 */
+      justify-content: flex-start;
+      /* justify-content: flex-end; */
+
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Flex Box(table, float, Block/Inline/Inline-block)-->
+   <div class="container">
+    <div class="item item1">1</div>
+    <div class="item item2">2</div>
+    <div class="item item3">3</div>
+    <div class="item item4">4</div>
+    <div class="item item5">5</div>
+    <div class="item item6">6</div>
+    <div class="item item7">7</div>
+    <div class="item item8">8</div>
+    <div class="item item9">9</div>
+    <div class="item item10">10</div>
+   </div>
+</body>
+</html>
